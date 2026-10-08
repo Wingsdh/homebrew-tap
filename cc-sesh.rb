@@ -5,7 +5,7 @@
 class CcSesh < Formula
   desc "sesh fork with built-in Claude Code live status in the picker"
   homepage "https://github.com/Wingsdh/cc-sesh"
-  version "2.2.1"
+  version "2.3.0"
   license "MIT"
 
   depends_on "tmux"
@@ -13,8 +13,8 @@ class CcSesh < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Wingsdh/cc-sesh/releases/download/v2.2.1/cc-sesh_Darwin_x86_64.tar.gz"
-      sha256 "2e395e2d1caaa5d1799c9adfe257d206bfb174dddfb34d5b6cf82bca1005b814"
+      url "https://github.com/Wingsdh/cc-sesh/releases/download/v2.3.0/cc-sesh_Darwin_x86_64.tar.gz"
+      sha256 "9286aeb9a4624c0db14758f82bb45c828e7448342afad4820c3c46b6fac43a54"
 
       define_method(:install) do
         bin.install "cc-sesh"
@@ -22,8 +22,8 @@ class CcSesh < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Wingsdh/cc-sesh/releases/download/v2.2.1/cc-sesh_Darwin_arm64.tar.gz"
-      sha256 "2af280a68ac749c869f16e24bac3571de2dd5c2468aabbf27313cb1a5442e859"
+      url "https://github.com/Wingsdh/cc-sesh/releases/download/v2.3.0/cc-sesh_Darwin_arm64.tar.gz"
+      sha256 "2e098d2c3bfb2d68bf168f7df6c9e618637c80bdbbc768bf720014eecf98f5e2"
 
       define_method(:install) do
         bin.install "cc-sesh"
@@ -34,16 +34,16 @@ class CcSesh < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Wingsdh/cc-sesh/releases/download/v2.2.1/cc-sesh_Linux_x86_64.tar.gz"
-      sha256 "5c497fbfc4ba29db60bbbcbe525394082258d8199c230dae07e519c578f4d9da"
+      url "https://github.com/Wingsdh/cc-sesh/releases/download/v2.3.0/cc-sesh_Linux_x86_64.tar.gz"
+      sha256 "d30bb48652dfc3a42d81515b4cfe38d59b30982a5d262e86dc2b0f35c0ee732b"
       define_method(:install) do
         bin.install "cc-sesh"
         man1.install "share/man/man1/cc-sesh.1"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Wingsdh/cc-sesh/releases/download/v2.2.1/cc-sesh_Linux_arm64.tar.gz"
-      sha256 "370a7cd1bace3a5fb766897889c8f58d44dc535b7b9097d6751133c65a5e4b9c"
+      url "https://github.com/Wingsdh/cc-sesh/releases/download/v2.3.0/cc-sesh_Linux_arm64.tar.gz"
+      sha256 "dd08c57637112ad89d23374376e9f1be1c0c18d7c57f1b360cc1a01f51ca1f08"
       define_method(:install) do
         bin.install "cc-sesh"
         man1.install "share/man/man1/cc-sesh.1"
